@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VIETANH KEY SHOP</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#1e293b;--muted:#64748b;--line:#e3e8f1;--blue:#2563eb;--purple:#7c3aed;--green:#16a34a;--red:#dc2626;--shadow:0 8px 25px #243b6810}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,system-ui,-apple-system,Arial,sans-serif}
+.topnote{background:#fff7e6;color:#9a6700;padding:10px 14px;text-align:center;border-bottom:1px solid #f3dfb0;font-size:13px}
+.wrap{width:min(1120px,94%);margin:auto}.header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:4}.head{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:900;color:#1d4ed8;letter-spacing:.2px}.brandmark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#2563eb,#8b5cf6);display:grid;place-items:center;color:white;font-weight:900}.status{font-size:12px;color:#64748b;background:#f1f5f9;border:1px solid #e2e8f0;padding:7px 11px;border-radius:99px}
+main{padding:22px 0 50px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:20px;margin-bottom:16px}.title{font-size:18px;font-weight:850;margin:0 0 14px;display:flex;align-items:center;gap:8px}.sub{color:var(--muted);font-size:13px}.auth{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{width:100%;border:1px solid #d8e0ec;border-radius:10px;background:#fff;padding:12px 13px;font:inherit;color:var(--ink);outline:none}.field:focus{border-color:#8aaeff;box-shadow:0 0 0 3px #2563eb14}.btn{border:0;border-radius:10px;padding:11px 15px;background:var(--blue);color:#fff;font:inherit;font-weight:750;cursor:pointer}.btn:hover{filter:brightness(.96)}.btn.alt{background:#eef2ff;color:#3730a3;border:1px solid #dfe4ff}.btn.green{background:#16a34a}.btn.red{background:#dc2626}.btn.gray{background:#f1f5f9;color:#334155;border:1px solid #e2e8f0}.btn.full{width:100%}.actions{display:flex;gap:9px;flex-wrap:wrap}.authbuttons{display:flex;gap:10px;margin-top:10px}.authbuttons .btn{flex:1}.notice{background:#eff6ff;border:1px solid #bfdbfe;color:#1d4ed8;border-radius:12px;padding:12px 14px;margin-bottom:16px;font-size:13px}
+.profiletop{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.userbadge{display:flex;align-items:center;gap:10px;font-weight:800}.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#dbeafe;color:#1d4ed8;font-weight:900}.role{font-size:11px;background:#f1f5f9;padding:4px 8px;border-radius:99px;color:#64748b}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}.stat{border:1px solid var(--line);border-radius:13px;padding:15px;background:#fbfcff}.statlabel{font-size:12px;color:var(--muted);margin-bottom:8px}.statvalue{font-size:22px;font-weight:900;color:#1e40af}.statfoot{font-size:12px;color:var(--muted);margin-top:4px}
+.navtiles{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:16px}.tile{border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 8px;text-align:center;font-weight:750;color:#334155;cursor:pointer}.tile:hover,.tile.active{border-color:#93b4ff;background:#eff6ff;color:#1d4ed8}.tile .ico{font-size:20px;display:block;margin-bottom:5px}
+.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}.sectiontitle{font-size:17px;font-weight:850;margin:0 0 16px}.steps{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#475569;font-size:13px;margin-bottom:14px}.stepnum{width:22px;height:22px;display:inline-grid;place-items:center;border-radius:50%;background:#dbeafe;color:#1d4ed8;font-weight:900}.packrow{display:flex;gap:10px;align-items:center}.packrow select{flex:1}.quantity{display:flex;align-items:center;gap:8px;margin:12px 0}.quantity .field{max-width:100px;text-align:center}.total{padding:12px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:10px;margin:12px 0;font-weight:800}.price{color:#16a34a}.buybtn{width:100%;background:linear-gradient(90deg,#2563eb,#7c3aed)}.bulk{background:linear-gradient(135deg,#fff,#f8faff)}.hint{color:#64748b;font-size:12px;margin:8px 0 13px}.minihead{font-weight:800;margin:16px 0 10px}.adminsection{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}.adminform{display:grid;grid-template-columns:1fr 1fr;gap:9px}.adminform .wide{grid-column:1/-1}.listplaceholder{padding:14px;border:1px dashed #cbd5e1;border-radius:10px;color:#64748b;background:#fafcff;font-size:13px}.tabsection{scroll-margin-top:90px}.footer{text-align:center;color:#94a3b8;font-size:12px;padding:18px}
+.modalbg{position:fixed;inset:0;background:#0f172a66;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modalbg.show{display:flex}.modal{background:white;border-radius:16px;padding:22px;width:min(430px,100%);box-shadow:0 20px 60px #0003}.modal h3{margin:0 0 10px}.modal p{color:#64748b;font-size:13px}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;transition:.2s;background:#172554;color:white;padding:12px 18px;border-radius:12px;z-index:20;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.navtiles{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.head{align-items:flex-start}.status{display:none}.adminform{grid-template-columns:1fr}.adminform .wide{grid-column:auto}}
+@media(max-width:420px){.card{padding:15px}.auth{grid-template-columns:1fr}.stats{gap:8px}.statvalue{font-size:19px}.navtiles{grid-template-columns:1fr 1fr}.title{font-size:17px}}
+</style>
+</head>
+<body>
+<div class="topnote">⚠️ Thông báo hệ thống · Đây là bản giao diện VIETANH demo, chưa kết nối kho key và thanh toán.</div>
+<header class="header"><div class="wrap head"><a class="brand" href="#"><span class="brandmark">VA</span> VIETANH KEY SHOP</a><span class="status">● Khách chưa đăng nhập</span></div></header>
+<main class="wrap">
+<div class="notice" id="sysnotice">🎁 Chào mừng đến với VIETANH KEY SHOP. Vui lòng kiểm tra kỹ gói key trước khi mua. <button class="btn alt" style="float:right;padding:4px 9px" onclick="this.parentElement.remove()">Đóng</button></div>
+<section class="card">
+<h2 class="title">⚡ VIETANH KEY SHOP - Đăng nhập / Đăng ký</h2>
+<div class="auth"><input class="field" placeholder="Nhập tên tài khoản (đặt tên gì cũng được)"><input class="field" type="password" placeholder="Nhập mật khẩu (ít nhất 6 ký tự)"></div>
+<div class="authbuttons"><button class="btn" onclick="showToast('Bản demo: đăng nhập chưa được kết nối.')">Đăng nhập</button><button class="btn alt" onclick="showToast('Bản demo: đăng ký chưa được kết nối.')">Đăng ký</button></div>
+<p class="sub">Khách · Chưa đăng nhập · CTV</p>
+</section>
+<section class="card">
+<div class="profiletop"><div class="userbadge"><span class="avatar">K</span><div>Khách <div class="sub" style="font-weight:400">Chưa đăng nhập</div></div><span class="role">Khách</span></div>
+<div class="actions"><button class="btn alt" onclick="document.getElementById('deposit').scrollIntoView({behavior:'smooth'})">💳 Nạp Tiền</button><button class="btn gray" onclick="showToast('Vui lòng đăng nhập để đổi mật khẩu.')">🔒 Đổi Mật Khẩu</button><button class="btn gray" onclick="showToast('Bạn chưa đăng nhập.')">🚪 Đăng Xuất</button></div></div>
+<div class="stats">
+<div class="stat"><div class="statlabel">💰 Số dư khả dụng</div><div class="statvalue">0đ</div><div class="statfoot"><button class="btn alt" style="padding:5px 10px" onclick="document.getElementById('deposit').scrollIntoView({behavior:'smooth'})">+ Nạp</button></div></div>
+<div class="stat"><div class="statlabel">🛍️ Tổng tiền đã mua</div><div class="statvalue">0đ</div><div class="statfoot">Tổng giao dịch</div></div>
+<div class="stat"><div class="statlabel">🔑 Tổng key đã mua</div><div class="statvalue">0</div><div class="statfoot">Key đã nhận</div></div>
+<div class="stat"><div class="statlabel">💳 Tổng tiền đã nạp</div><div class="statvalue">0đ</div><div class="statfoot">Lịch sử nạp</div></div>
+</div>
+<div class="navtiles">
+<button class="tile active" onclick="go('buy')"><span class="ico">⚡</span>Mua Key Mới</button>
+<button class="tile" onclick="go('mykeys')"><span class="ico">📋</span>Key Của Tôi</button>
+<button class="tile" onclick="go('history')"><span class="ico">🕒</span>Lịch Sử Số Dư</button>
+<button class="tile" onclick="go('ranking')"><span class="ico">🏆</span>Bảng Xếp Hạng</button>
+<button class="tile" onclick="go('admin')"><span class="ico">🛠️</span>Quản lý Admin</button>
+</div>
+</section>
+<div class="grid2">
+<section class="card tabsection" id="buy">
+<h2 class="sectiontitle">⚡ Mua Mã Key Tự Động</h2>
+<div class="steps"><span class="stepnum">1</span> Chọn Gói Key:</div>
+<select class="field" id="pack" onchange="calc()"><option value="0">Đang tải gói hàng...</option><option value="7000">Key 1 Ngày — 7.000đ</option><option value="15000">Key 7 Ngày — 15.000đ</option><option value="50000">Key VIP — 50.000đ</option></select>
+<div class="steps" style="margin-top:15px"><span class="stepnum">2</span> Số Lượng Key Muốn Mua:</div>
+<div class="quantity"><button class="btn alt" onclick="change(-1)">−</button><input class="field" id="qty" type="number" min="1" value="1" onchange="calc()"><button class="btn alt" onclick="change(1)">+</button></div>
+<div class="total">Thanh toán: <span id="total" class="price">Chưa chọn gói 0đ</span></div>
+<button class="btn buybtn" onclick="showToast('Đây là giao diện demo. Chưa có thanh toán hoặc kho key thật.')">⚡ Mua Key Ngay</button>
+</section>
+<section class="card bulk">
+<h2 class="sectiontitle">📦 Mua Tùy Chọn (400đ/key)</h2>
+<div class="sub">Kho sỉ: 0 key</div><div class="hint">Tối thiểu 20 key · Thành tiền: <b id="bulkprice">0đ</b></div>
+<input class="field" id="bulkqty" type="number" min="20" placeholder="Nhập số lượng key (VD: 20)" oninput="document.getElementById('bulkprice').textContent=(Math.max(0,+this.value||0)*400).toLocaleString('vi-VN')+'đ'">
+<button class="btn full" style="margin-top:10px" onclick="showToast('Mua tùy chọn chưa kết nối backend.')">Mua tùy chọn</button>
+<div class="adminsection"><h2 class="sectiontitle">⭐ Mua Key CTV (330đ/key)</h2><div class="sub">Kho CTV: 0 key</div><div class="hint">Chỉ tài khoản CTV mới mua được · Thành tiền: 0đ</div>
+<input class="field" type="number" placeholder="Nhập số lượng key CTV muốn mua..."><button class="btn full" style="margin-top:10px" onclick="showToast('Chức năng CTV cần tài khoản và backend.')">Mua Key CTV (330đ/key)</button></div>
+</section></div>
+<section class="card tabsection" id="mykeys"><h2 class="title">📋 Danh Sách Key Của Tôi</h2><div class="listplaceholder">Vui lòng đăng nhập để xem key đã mua.</div></section>
+<section class="card tabsection" id="history"><h2 class="title">🕒 Lịch Sử Biến Động Số Dư</h2><div class="listplaceholder">Vui lòng đăng nhập để xem lịch sử biến động số dư.</div></section>
+<section class="card tabsection" id="ranking"><h2 class="title">🏆 Bảng Xếp Hạng Đua Top Mua Key</h2><div class="listplaceholder">Đang tải bảng xếp hạng...</div></section>
+<section class="card tabsection" id="deposit"><h2 class="title">💳 Nạp Tiền</h2><div class="notice">Bản demo chưa tích hợp ngân hàng. Không chuyển tiền vào thông tin chưa được xác minh.</div><div class="actions"><button class="btn alt" onclick="showToast('Hãy liên hệ chủ shop để biết phương thức nạp hợp lệ.')">Hướng dẫn nạp</button></div></section>
+<section class="card tabsection" id="admin"><h2 class="title">🛠️ Quản lý Admin</h2><p class="sub">Key chưa bán tự động xóa sau 30 ngày kể từ lúc nhập kho.</p>
+<div class="notice">Khu vực Admin chỉ là giao diện mẫu. Quyền Admin thật phải được kiểm tra ở máy chủ, không thể bảo vệ bằng HTML công khai.</div>
+<div class="adminsection"><h3 class="sectiontitle">Phân quyền Admin</h3><p class="sub">Nhập tên tài khoản, Email hoặc UID để cấp hoặc xóa quyền Admin:</p><input class="field" placeholder="VD: tenban hoặc ban@vietanh.shop"><div class="actions" style="margin-top:9px"><button class="btn" onclick="showToast('Demo: cấp quyền chưa được kết nối.')">+ Cấp quyền Admin</button><button class="btn red" onclick="showToast('Demo: xóa quyền chưa được kết nối.')">Xóa quyền Admin</button></div><div class="minihead">Danh sách Admin hiện tại:</div><div class="listplaceholder">Đang tải...</div></div>
+<div class="adminsection"><h3 class="sectiontitle">Quản lý Cộng Tác Viên (CTV)</h3><input class="field" placeholder="VD: tenctv hoặc ctv@vietanh.shop"><div class="actions" style="margin-top:9px"><button class="btn" onclick="showToast('Demo: thêm CTV chưa được kết nối.')">+ Thêm làm CTV</button><button class="btn red" onclick="showToast('Demo: gỡ CTV chưa được kết nối.')">Gỡ quyền CTV</button></div><div class="minihead">Danh sách CTV hiện tại:</div><div class="listplaceholder">Đang tải...</div></div>
+<div class="adminsection"><h3 class="sectiontitle">Quản lý số dư & người dùng</h3><div class="adminform"><input class="field wide" placeholder="Tên tài khoản / Email / UID người cần xử lý"><input class="field" type="number" placeholder="Nhập số tiền cộng (VNĐ)"><button class="btn" onclick="showToast('Demo: cộng số dư chưa được kết nối.')">Cộng số dư</button><button class="btn red" onclick="showToast('Demo: xóa số dư chưa được kết nối.')">Xóa số dư (0đ)</button><button class="btn red wide" onclick="showToast('Demo: xóa người dùng chưa được kết nối.')">Xóa người dùng</button></div></div>
+<div class="adminsection"><h3 class="sectiontitle">1. Tạo gói Key mới</h3><div class="adminform"><input class="field" placeholder="Tên gói (VD: 1 Ngày)"><input class="field" type="number" placeholder="Giá bán VNĐ"><button class="btn wide" onclick="showToast('Demo: thêm gói chưa được kết nối.')">+ Thêm gói hàng</button></div></div>
+<div class="adminsection"><h3 class="sectiontitle">2. Nhập kho Key theo gói (mỗi dòng 1 key)</h3><select class="field"><option>Chọn gói key</option></select><textarea class="field" rows="4" style="margin-top:9px" placeholder="Mỗi dòng nhập một key (demo)"></textarea><button class="btn" style="margin-top:9px" onclick="showToast('Demo: nhập kho chưa được kết nối.')">Nhập Key vào kho gói</button></div>
+<div class="adminsection"><h3 class="sectiontitle">3. Lọc & xóa key chưa bán trong gói</h3><input class="field" placeholder="Tìm nhanh mã key..."><div class="actions" style="margin-top:9px"><button class="btn alt">Chọn hết</button><button class="btn alt">Bỏ chọn</button><button class="btn red">Xóa đã chọn</button></div></div>
+<div class="adminsection"><h3 class="sectiontitle">4. Kho Mua tùy chọn (400đ/key) — Còn: 0 key</h3><button class="btn alt" onclick="showToast('Demo: nhập kho tùy chọn chưa kết nối.')">Nhập Key vào kho Tùy chọn</button><input class="field" style="margin-top:9px" placeholder="Tìm key trong kho Tùy chọn..."><div class="actions" style="margin-top:9px"><button class="btn alt">Chọn hết</button><button class="btn alt">Bỏ chọn</button><button class="btn red">Xóa đã chọn</button></div></div>
+<div class="adminsection"><h3 class="sectiontitle">5. Kho Key CTV (330đ/key — chỉ CTV mua được) — Còn: 0 key</h3><button class="btn alt" onclick="showToast('Demo: nhập kho CTV chưa kết nối.')">Nhập Key vào kho CTV</button><input class="field" style="margin-top:9px" placeholder="Tìm key trong kho CTV..."><div class="actions" style="margin-top:9px"><button class="btn alt">Chọn hết</button><button class="btn alt">Bỏ chọn</button><button class="btn red">Xóa đã chọn</button></div></div>
+</section>
+<div class="footer">© 2026 VIETANH KEY SHOP · Giao diện demo được dựng lại theo cấu trúc web tham khảo.</div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+function showToast(t){let el=document.getElementById('toast');el.textContent=t;el.classList.add('show');clearTimeout(window.tt);window.tt=setTimeout(()=>el.classList.remove('show'),2800)}
+function change(n){let q=document.getElementById('qty');q.value=Math.max(1,(+q.value||1)+n);calc()}
+function calc(){let p=+document.getElementById('pack').value||0,q=Math.max(1,+document.getElementById('qty').value||1);document.getElementById('total').textContent=p?((p*q).toLocaleString('vi-VN')+'đ'):'Chưa chọn gói 0đ'}
+function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});document.querySelectorAll('.tile').forEach(x=>x.classList.remove('active'));event.currentTarget.classList.add('active')}
+</script>
+</body></html>
